@@ -1,0 +1,46 @@
+.container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 15px;
+  background: #f5f6fa;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(30,30,30,0.08);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.toggle-btn {
+  padding: 8px 20px;
+  font-size: 1rem;
+  background: #4E9F3D;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.toggle-btn:hover {
+  background: #36802d;
+}
+
+.info-panel {
+  margin-top: 24px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: 0 0 8px rgba(30,30,30,0.04);
+  font-size: 1.14rem;
+}
+
+.info-row {
+  margin-bottom: 10px;
+}
